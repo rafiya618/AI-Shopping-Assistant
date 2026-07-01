@@ -26,7 +26,7 @@ Welcome to the **AI Shopping Assistant** project. This application demonstrates 
 
 ## 📂 Project Structure
 
-Within the `10_project_shopping_agent/` directory, you will find:
+Within the directory, you will find:
 
 * **[app.py](file:///c:/Users/Apollo/Downloads/agentic-ai-crash-course/agentic-ai-crash-course-main/agentic-ai-crashcourse-code/10_project_shopping_agent/app.py)**: The main Streamlit web application. Sets up page configuration, manages user inputs, runs the agent, and presents the chat history.
 * **[shopping_agent.py](file:///c:/Users/Apollo/Downloads/agentic-ai-crash-course/agentic-ai-crash-course-main/agentic-ai-crashcourse-code/10_project_shopping_agent/shopping_agent.py)**: Core agent definition. Contains the [agent](file:///c:/Users/Apollo/Downloads/agentic-ai-crash-course/agentic-ai-crash-course-main/agentic-ai-crashcourse-code/10_project_shopping_agent/shopping_agent.py#L151-L181) instance, system instructions, and definitions for tools:
